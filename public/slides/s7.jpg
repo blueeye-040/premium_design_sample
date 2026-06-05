@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>404 Error - Page Not Found</title>
+    <meta name="description" content="404 Error - Page Not Found" />
+    <meta name="keywords" content="404 Error - Page Not Found" />
+    <meta name="author" content="" />
+    <meta name="robots" content="index, follow" />
+    <meta name="alexaVerifyID" content="J3Fdl6FZ4urlU3qzKwPfxR3aFn4" />
+    <meta name="google-site-verification" content="qdX4c4vmQ5ts0HUFFW6Na3zCLQK-TN-VzHeQlkM1kRY" />
+    <link rel="icon" type="img/ico" href="https://www.regalokitchens.com/img/icon.png" />
+    <link rel="icon" href="https://www.regalokitchens.com/img/fevi.png" type="image/gif" sizes="16x16">
+    <!-- responsive meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- For IE -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- master stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Responsive stylesheet -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="images/favicon/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="images/favicon/favicon-16x16.png" sizes="16x16">
+
+
+</head>
+
+<body>
+    <div class="boxed_wrapper">
+        <!--Start Main Header-->
+
+        <!--<div class="preloader"></div>-->
+        <!-- Start Top Bar style2 -->
+        <!-- End Top Bar style2 -->
+        <!--Start Main Header-->
+        <!-- Start Top Bar style2 -->
+        
+        <!-- End Top Bar style2 -->
+        <!--Start Main Header-->
+        
+        <!--<div class="preloader"></div>-->
+        <!-- Start Top Bar style2 -->
+        <!-- End Top Bar style2 -->
+        <!--Start Main Header-->
+        <!-- Start Top Bar style2 -->
+        <section class="top-bar-style2">
+            <div class="top-style2 clearfix">
+                <div class="top-style2-left top-right-menu">
+<!--                    <p><span class="icon-phone"></span>We have Answers</p>
+-->                    <ul class="top-right-menu">
+       <li><a href="https://regalocrm.com/mis/search_regno.php"  style="text-decoration:none; color:#FFFFFF;" target="_blank">Track Order</a></li> 
+                        <li> <a href="contact-us.php"  style="text-decoration:none; color:#FFFFFF;">Contact Us</a></li>
+                            <li> <a href="media.php"  style="text-decoration:none; color:#FFFFFF;">Media</a></li>
+                        <li> <a href="blog.php"  style="text-decoration:none; color:#FFFFFF;">Blog</a></li>
+                         <li> <a href="articles.php"  style="text-decoration:none; color:#FFFFFF;">Articles</a></li>
+						<li> <a href="store-locator.php"  style="text-decoration:none; color:#FFFFFF;">Store Locator</a></li>
+                    </ul>
+                </div>
+<!--                https://wa.me/+91-9971006612?text=I'm%20would%20like%20to%20know%20more%20about%20the%20kitchen
+ -->                
+                <div class="top-style2-right">
+                    <ul class="top-right-menu">
+         <li><a href="https://api.whatsapp.com/send?phone=919971006612&fbclid=IwAR1WRmCiuwKJtBFXMFIRz9CJFyQrxCgSrhs2HBYidJvhq-QoXmcOqX22Vsw" target="_blank"  style="text-decoration:none; color:#FFFFFF;">
+         <i class="fa fa-whatsapp" aria-hidden="true"></i> +91 9971006612</a></li> 
+                        <li> <a href="mailto:enquiry@regalokitchens.com"  style="text-decoration:none; color:#FFFFFF;"><i class="fa fa-envelope" aria-hidden="true"></i> enquiry@regalokitchens.com</a></li>
+                    </ul>
+                    <ul class="topbar-social-links">
+                        <li><a href="https://www.facebook.com/regalokitchens" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="https://www.instagram.com/regalokitchen" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.youtube.com/user/regalokitchens" target="_blank"><i class="fa fa-youtube" aria-hidden="true"></i></a></li>
+                        <li><a href="https://twitter.com/regalokitchens" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+										<li><a href="https://in.linkedin.com/company/regalo-kitchens-pvt.-ltd" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+
+                        <li><a href="https://in.pinterest.com/regalokitchens/_created/" target="_blank"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
+<!--                        <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+-->                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- End Top Bar style2 -->
+        <!--Start Main Header-->
+        <header class="main-header header-style2 stricky">
+            <div class="inner-container clearfix">
+                <div class="logo-box-style2 float-left">
+                    <a href="/">
+                        <img src="images/resources/logo.png" alt="Regalo Kitchens">
+                    </a>
+                </div>
+                <div class="main-menu-box float-right">
+                    <nav class="main-menu style2 clearfix">
+                        <div class="navbar-header clearfix">
+                            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        </div>
+                        <div class="navbar-collapse collapse clearfix"> 
+                            <ul class="navigation clearfix">
+                           <li class="current "><a href="/">Home</a>
+                                </li> 
+                                <li class="dropdown"><a href="the-company.php">About Us</a>
+                                    <ul>
+                                    <li><a href="the-company.php#overview">The Company</a></li>
+                      <li><a href="the-company.php#business-associate">Business Associate</a></li>
+                      <li><a href="the-company.php#regalo-team">Regalo Team</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown"><a href="#"><!--Design -->Products</a>
+                                    <ul>
+                      <li><a href="modular-kitchen.php">Modular Kitchen</a></li>
+                      <li><a href="modular-kitchen-design.php">Modular Kitchen Design</a></li>
+					  <li><a href="kitchen-design.php">Kitchen Design</a></li>
+                      <li><a href="wardrobe-design.php">Modular Wardrobe</a></li>
+                      <li><a href="lcd-panel-design.php">TV Panel</a></li>
+                      <li><a href="vanity-design.php">Bathroom Vanity</a></li>
+                                                                           </ul>
+                                </li><li class="dropdown"><a href="#">Kitchen</a>
+                                    <ul>
+                                       <li><a href="l-shaped-kitchen.php">L Shaped Kitchen</a></li>
+                                       <li><a href="u-shaped-kitchen.php">U Shaped Kitchen</a></li>
+                                       <li><a href="g-shaped-kitchen.php">G Shaped Kitchen</a></li> 
+                                       <li><a href="in-line-kitchen.php">In-Line Kitchen</a></li> 
+                                       <li><a href="parallel-kitchen.php">Parallel Kitchen</a></li> 
+                                       <li><a href="island-kitchen.php">Island Kitchen</a></li>
+                                       <li><a href="italian-kitchen.php">Italian Kitchen</a></li>
+                                       <li><a href="german-kitchen.php">German Kitchen</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown"><a href="#">Wardrobe </a>
+                                    <ul>
+                                        <li><a href="walkin-closet.php">Walk in Closet</a></li>
+                                        
+                                        <li><a href="sliding-doors.php">Sliding Doors</a></li>
+                                        <li><a href="openable-shutter.php">Openable Shutter</a></li>
+                                                                           </ul>
+                                </li>
+                                <li><a href="service-and-process.php">Our&nbsp;Process</a>
+                                                                <li class="dropdown"><a href="#">Testimonial</a>
+                                    <ul>
+                                        <li><a href="testimonials-video.php">Videos </a></li>
+                                        <!-- <li><a href="customer-review.php" >Customer Review</a></li> -->
+                                        <li><a href="all-resolved-customer-complaints.php" >Resolved Complaints</a></li>
+                                    </ul>
+                                </li>
+                                 								<li class="dropdown"><a href="#">Career </a>
+                                    <ul>
+                                        <li><a href="current-openings.php" >Current Openings</a></li>
+                                        <li><a href="apply-now.php" >Apply Now</a></li>
+                                        <li><a href="life-at-regalo.php" >Life At Regalo</a></li>
+                                    </ul>
+                                </li>
+								
+								<li class="dropdown"><a href="#">Support </a>
+                                    <ul>
+                                        <li><a href="connect-via-phone.php" >Connect Via Phone</a></li>
+                                        <li><a href="log-complaint.php" >Log Complaint</a></li>
+                                    </ul>
+                                </li>
+                              <!--<li><a href="blog.php">Blog</a></li>
+                                <li><a href="contact-us.php">Contact Us</a></li> -->
+                            </ul>
+                        </div>
+                    </nav>
+                    <div class="mainmenu-right style2">
+          
+                        <div class="button">
+                            <a class="btn-one" href="index.php#get"><!--product --> Enquiry<!--Get a Quote --><!--<span class="flaticon-next"></span>--></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!--End Main Header-->
+
+        <!--Main Slider-->
+              <!--Start breadcrumb area-->
+        <section class="breadcrumb-area style2" style="background-image: url(images/resources/breadcrumb-bg-2.jpg);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-12">
+                        <div class="inner-content-box clearfix">
+                            <div class="title-s2 text-left" style="padding:200px 0 7px;">
+                                <!-- <span>Testimonial</span>   -->
+                                <h1 align="left"
+                                    style="line-height:40px; text-transform:uppercase; color:#FFFFFF; font-weight: normal;text-shadow: 0 2px 5px rgba(0,0,0,.5);">
+                                    404 Error - Page Not Found </h1>
+
+                            </div>
+                            <div class="breadcrumb-menu float-left">
+                                <ul class="clearfix">
+                                    <li><a href="/" style="text-shadow: 0 2px 5px rgba(0,0,0,.5); color:#fff;  ">Home</a></li>
+
+                                    <li class="active"><span style="background-color:#db464a; text-shadow: 0 2px 5px rgba(0,0,0,.5); ">404 Error - Page Not Found</span></li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!--Start footer area Style4-->
+            <!--Start footer area Style4-->
+       <footer class="footer-area style4">
+            <div class="container">
+                <div class="row">
+                
+                   
+                    
+                    
+                    <!--End single footer widget-->
+                  
+                   <div class="col-xl-3 col-lg-4 col-md-12 col-sm-12 wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms" >
+                        <div class="single-footer-widget pdtop30-s4" >
+                            <div class="title-style2" >
+                                <h3>Modular&nbsp;Kitchen</h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left">
+        
+         <li><a href="modular-kitchen-in-delhi.php">Modular Kitchen in Delhi</a></li>
+                                   <li><a href="modular-kitchen-in-gurgaon.php">Modular Kitchen in Gurgaon<!--Gurugram--></a></li>
+                                   <li><a href="modular-kitchen-in-noida.php">Modular Kitchen in Noida</a></li>
+                                   <li><a href="modular-kitchen-in-jaipur.php">Modular Kitchen in Jaipur</a></li>
+                                   <li><a href="modular-kitchen-in-chandigarh.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Chandigarh</a></li>
+                                   <li><a href="modular-kitchen-in-ludhiana.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Ludhiana</a></li>
+                                   <li><a href="modular-kitchen-in-ghaziabad.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Ghaziabad</a></li>
+                                   <li><a href="modular-kitchen-in-faridabad.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Faridabad</a></li>
+                                   <li><a href="modular-kitchen-in-panchkula.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Panchkula</a></li>
+				   <li><a href="modular-kitchen-in-lucknow.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Lucknow</a></li>
+                                   <li><a href="modular-kitchen-in-panipat.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Panipat</a></li>
+                                   <li><a href="modular-kitchen-in-jammu.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Jammu</a></li>
+                                   <li><a href="modular-kitchen-in-rohtak.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Rohtak</a></li>
+                                   <li><a href="modular-kitchen-in-hisar.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Hisar</a></li>
+                                   <li><a href="modular-kitchen-in-bangalore.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Bangalore</a></li>
+                                   <li><a href="modular-kitchen-in-agra.php">Modular&nbsp;Kitchen&nbsp;in&nbsp;Agra</a></li>
+								    
+
+                                </ul>
+                            </div>
+                       
+                        </div>
+                        
+                    </div>
+                 
+                  
+                   <div class="col-xl-3 col-lg-3 col-md-12 col-sm-12 wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms" >
+                        <div class="single-footer-widget pdtop30-s4" >
+                            <div class="title-style2" >
+                                <h3>Modular Wardrobe</h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left borders-left">
+        
+           <li><a href="modular-wardrobe-in-delhi.php">Modular Wardrobe in Delhi</a></li>
+                                   <li><a href="modular-wardrobe-in-gurgaon.php">Modular Wardrobe in Gurgaon<!--Gurugram--></a></li>
+                                   <li><a href="modular-wardrobe-in-noida.php">Modular Wardrobe in Noida</a></li>
+                                   <li><a href="modular-wardrobe-in-jaipur.php">Modular Wardrobe in Jaipur</a></li>
+                                   <li><a href="modular-wardrobe-in-chandigarh.php">Modular&nbsp;Wardrobe&nbsp;in&nbsp;Chandigarh</a></li>
+                                   <li><a href="modular-wardrobe-in-ludhiana.php">Modular&nbsp;Wardrobe&nbsp;in&nbsp;Ludhiana</a></li>
+                                   <li><a href="modular-wardrobe-in-ghaziabad.php">Modular&nbsp;Wardrobe&nbsp;in&nbsp;Ghaziabad</a></li>
+                                   <li><a href="modular-wardrobe-in-faridabad.php">Modular&nbsp;Wardrobe&nbsp;in&nbsp;Faridabad</a></li>
+                                   <li><a href="modular-wardrobe-in-panchkula.php">Modular&nbsp;Wardrobe&nbsp;in&nbsp;Panchkula</a></li>
+                                </ul>
+                            </div>
+                       
+                        </div>
+                        
+                    </div>
+                 
+                  <div class="col-xl-2 col-lg-1 col-md-12 col-sm-12 wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms" >
+                        <div class="single-footer-widget pdtop30-s4" >
+                            <div class="title-style2" >
+                                <h3>Quick Links</h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left borders-left">
+        
+           <li><a href="current-openings.php">Current Openings</a></li>
+            <li><a href="apply-now.php">Apply Now</a></li>
+			<li><a href="life-at-regalo.php">Life At Regalo</a></li>
+              <li><a href="service-and-process.php">Our Process</a></li>
+           <li><a href="testimonials-video.php">Videos</a></li>
+		      <li><a href="blog.php">Blog</a></li>
+			     <li><a href="store-locator.php">Store Locator</a></li> 
+            <li><a href="index.php#get">Enquiry Now</a></li><li><a href="privacy-policy.php">Privacy Policy</a></li>
+             <!-- <li><a href="#customer-review.php">Customer Reviews</a></li> -->
+                                </ul>
+                            </div>
+                       
+                        </div>
+                        
+                    </div>
+                    <!--Start single footer widget-->
+                                        
+                    <div class="col-xl-4  col-lg-3 col-md-12 col-sm-12 wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms" >
+                        <div class="single-footer-widget pdtop30-s4" >
+                            <div class="title-style2" >
+                                <h3>Useful Links</h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left borders-left">
+        								<li><a href="modular-kitchen-price-in-delhi.php">Modular Kitchen Price in Delhi</a></li>
+           <li><a href="top-10-modular-kitchen-brand-in-india.php"> Top 10 Modular Kitchen Brands In India </a></li>
+							    <li><a href="luxury-modular-kitchen-design.php">Luxury Modular Kitchen Design</a></li>
+                                <li><a href="luxury-modular-kitchen-design-price-by-manufacturer-patparganj.php">Luxury Modular Kitchen Design in Patparganj</a></li>
+							    <li><a href="luxury-modular-kitchen-design-price-by-manufacturer-anand-vihar.php">Luxury Modular Kitchen Design in Anand Vihar</a></li>
+                                <li><a href="modular-kitchen-new-delhi.php">Modular Kitchen Design in New Delhi</a></li>
+
+                                
+                                </ul>
+                            </div>
+                       <div class="title-style2" >
+                                <h3>Modular&nbsp;Kitchen&nbsp; Manufacturer </h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left">
+								    <li><a href="modular-kitchen-price-by-manufacturer.php"> Modular Kitchen Price by Manufacturer  </a></li>
+
+								    
+		<li><a href="modular-kitchen-price-by-manufacturer-in-gurgaon.php">Modular&nbsp;Kitchen&nbsp;Price&nbsp;by&nbsp;Manufacturer&nbsp;in&nbsp;Gurgaon</a></li>
+	    <li><a href="modular-kitchen-manufacturer-price-in-faridabad.php">Modular&nbsp;Kitchen&nbsp;Price&nbsp;by&nbsp;Manufacturer&nbsp;in&nbsp;Faridabad</a></li>
+		<li><a href="modular-kitchen-price-by-manufacturer-in-ghaziabad.php">Modular&nbsp;Kitchen&nbsp;Price&nbsp;by&nbsp;Manufacturer&nbsp;in Ghaziabad</a></li>
+		<li><a href="modular-kitchen-price-by-manufacturer-in-lucknow.php">Modular&nbsp;Kitchen&nbsp;Price&nbsp;by&nbsp;Manufacturer&nbsp;in&nbsp;Lucknow</a></li>
+
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <!--End single footer widget-->
+                </div>
+				
+				
+				<div class="row">
+                
+                   
+                    
+                    
+                    <!--End single footer widget-->
+                  
+                   <div class="col-xl-5 col-lg-4 col-md-12 col-sm-12 wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms" >
+                       <div class="single-footer-widget pdtop30-s4">
+                            <div class="title-style2" >
+                                <h3>Our Branches</h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left">
+   
+                    <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px;"><strong>Patparganj</strong>-147, Patparganj Industrial Area, Patparganj, New Delhi, 110092</a></li>
+
+               <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px;"><strong>Gurugram</strong>-A-14/1, First Floor, DLF Phase-1, Gurugram- 122002</a></li>
+            <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px;"><strong>Naraina</strong>-B-80, 1st Floor, Naraina Industrial Area Phase-II, New Delhi- 110028</a></li>            <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px;"><strong>Noida (Factory) </strong>-B-3/B Sector-63 Noida, Uttar Pradesh-201301</a></li>
+            <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px;"><strong>Chandigarh</strong>-SCO 34-37, 1st Floor, Sec-9D, Amar Ujala Building, Chandigarh-160009</a></li>
+            <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px;"><strong>Jaipur</strong>-B 29-30, B 39-40 22 Godam Industrial Area, Jaipur-302001 <!--(Rajasthan)--> </a></li>
+            <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Ludhiana</strong>-Dada Motors Mahindra, 4th Floor, Savitri Complex, 2, Grand Trunk Rd, Near Dholewal Chowk, Ludhiana, Punjab - 141003 </a></li>
+     
+ 
+ 
+ 
+               </ul>
+                            </div>
+                            
+                                                    </div>                         
+                    </div>
+                 
+                  <div class="col-xl-7 col-lg-7 col-md-12 col-sm-12 wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms" >
+                        <div class="single-footer-widget pdtop30-s4">
+                            <div class="title-style2" >
+                                <h3><!--Branches--></h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left  borders-left">
+   
+       
+     <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Lucknow </strong>-1st Floor, B 332, Sector B Road, Gole Market, Mahanagar, Lucknow, Uttar Pradesh- 226006</a></li>
+              <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Bangalore  </strong>-  2nd Floor, 425, 27th Main Rd, Sector 1, HSR Layout, Bengaluru, Karnataka - 560102</a></li>          
+             <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Agra  </strong>- Plot No 79-C, Gandhi Nagar Below Udupi Brindavan Restaurant, Nehru Nagar Crossing, Agra,  Uttar Pradesh - 282002</a></li> 
+<li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Jammu  </strong>- Shop No.- 44/9 & 10 , Sector C, Sainik Colony, Jammu, Jammu & Kashmir -180011</a></li>
+ <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Hisar  </strong>- JK Complex, Vidyut Nagar, Industrial Area, Hisar, Haryana - 125005<!--- Khasra no -5443//1(11-4), Delhi road, Near Tata Telmos, Vidyut Nagar,Hisar, Haryana - 125001--></a></li>      
+ <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Noida  </strong>- Urbtech trade center Tower  IS303 3rd floor, Noida 132</a></li>      
+ 
+ <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Panipat   </strong>- Shop no. - 21-22, Vishal Market, Barsat Rd, opposite Ganesh Dharam Kanta, Sector 13-17, Chungi, Panipat, Haryana 132103</a></li>  
+  <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Rohtak   </strong>- Plot No.4143, First Floor of Bank of Baroda, Tale Ram Complex, Bharat Colony, Sonepat Road Rohtak-124001</a></li>
+   <li style="font-size:10px;"><a href="contact-us.php" style="font-size:10px; line-height:12px;"><strong>Sant Nagar   </strong>- H 18, Sant Nagar, East of Kailash, New Delhi, Delhi 110065</a></li>
+ 
+ 
+               </ul>
+                            </div>
+                            
+                            <div class="single-footer-widget marbtm50-s4" style="padding-left:30px;">
+                            <div class="our-info-box">
+                                <div class="follow-us-social-links clearfix" >
+                                    <!--<span>Follow Us On : </span> -->
+                                    <ul>
+                <li><a href="https://www.facebook.com/regalokitchens" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.instagram.com/regalokitchen" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.youtube.com/user/regalokitchens" target="_blank"><i class="fa fa-youtube" aria-hidden="true"></i></a></li>
+                <li><a href="https://twitter.com/regalokitchens" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+								<li><a href="https://in.linkedin.com/company/regalo-kitchens-pvt.-ltd" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+
+                <li><a href="https://in.pinterest.com/regalokitchens/_created/" target="_blank"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        
+                    </div>
+                    
+                    
+                   
+                 
+                  <!--<div class="col-xl-4 col-lg-1 col-md-12 col-sm-12 wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms" >
+                        <div class="single-footer-widget pdtop30-s4" >
+                            <div class="title-style2" >
+                                <h3>Quick Links</h3>
+                            </div>
+                            <div class="usefull-links">
+   <ul class="float-left borders-left">
+        
+           <li><a href="current-openings.php">Current Openings</a></li>
+            <li><a href="apply-now.php">Apply Now</a></li>
+			<li><a href="life-at-regalo.php">Life At Regalo</a></li>
+              <li><a href="service-and-process.php">Our Process</a></li>
+           <li><a href="testimonials-video.php">Videos</a></li>
+            <li><a href="index.php#get">Enquiry Now</a></li><li><a href="privacy-policy.php">Privacy Policy</a></li>
+             <!-- <li><a href="#customer-review.php">Customer Reviews</a></li> ->
+                                </ul>
+                            </div>
+                       
+                        </div>
+                        
+                    </div>-->
+                    <!--Start single footer widget-->
+                    
+                    <!--End single footer widget-->
+                </div>
+            </div>
+        </footer>
+        <!--End footer area style4-->
+
+        <!--Start Footer Contact Info Area-->
+        <section class="footer-contact-info-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-12">
+                        <ul class="footer-contact-info clearfix wow fadeInDown" data-wow-delay="0ms" data-wow-duration="1200ms">
+                            <li>
+                                <div class="single-footer-contact-info">
+                                    <div class="inner">
+                                        <div class="icon">
+                                            <span class="icon-global"></span>
+                                        </div>
+                                        <div class="text">
+                                            <p><a href="contact-us.php" style="color:#828282; text-decoration:none;">   Corporate Office : B-89/ B Sector-63, Noida
+     Uttar Pradesh -201301</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="single-footer-contact-info">
+                                    <div class="inner">
+                                        <div class="icon">
+                                            <span class="icon-support1"></span>
+                                        </div>
+                                        <div class="text">
+                                            <p><span>Mon - Sun : </span>  <a href="tel:+91 9971006612" style="color:#828282; text-decoration:none;">+91 9971006612  </a><br> 
+                                           <span> For Franchise : </span> <a href="tel:+91 9971006194" style="color:#828282; text-decoration:none;">+91 9971006194</a><!----></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="single-footer-contact-info">
+                                    <div class="inner">
+                                        <div class="icon">
+                                            <span class="icon-shipping-and-delivery"></span>
+                                        </div>
+                                        <div class="text">
+                                            <p><a href="mailto:enquiry@regalokitchens.com" style="color:#828282; text-decoration:none;">enquiry@regalokitchens.com</a><br> 
+                                               <a href="mailto:support@regalokitchens.com"  style="color:#828282; text-decoration:none;">support@regalokitchens.com</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--End Footer Contact Info Area-->
+
+        <!--Start footer bottom area-->
+        <section class="footer-bottom-area style3">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12">
+                        <div class="copyright-text text-center wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1200ms">
+                            <p>Copyright &copy; 2025 All Rights Reserved <a href="https://www.regalokitchens.com/">Regalo Kitchens</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--End footer bottom area-->
+
+
+
+
+    <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-angle-up"></span></div>
+
+
+
+    <script src="js/jquery.js"></script>
+    <script src="js/appear.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/bootstrap-select.min.js"></script>
+    <script src="js/jquery.bootstrap-touchspin.js"></script>
+    <script src="js/jquery.easing.min.js"></script>
+    <script src="js/jquery.enllax.min.js"></script>
+    <script src="js/jquery.paroller.min.js"></script>
+    <script src="js/owl.js"></script>
+    <script src="js/wow.js"></script>
+
+
+    <!-- thm custom script -->
+    <script src="js/custom.js"></script>
+
+        <!--End footer bottom area-->
+
+
+<script src="js/jquery.countTo.js"></script>
+<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siqd93326ee29ecb321866795a3a4dd587c0961fdd433995d07292f7ac317552782" defer></script>
+
+  <a href="https://wa.me/919971006612" class="whatsapp_float" target="_blank" rel="noopener noreferrer"> <i class="fa fa-whatsapp whatsapp-icon"></i>   </a>
+    <a href="https://www.regalokitchens.com/#get" class="call_float" target="_blank" rel="noopener noreferrer" title="Get A Free Quote"><img src="freequote.png" /><!-- <i class="fa fa-envelope call-icon"></i> -->  </a>
+ 
+      <style>
+
+
+/* for desktop */
+.whatsapp_float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 10px;
+    left: 10px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}
+
+.whatsapp-icon {
+    margin-top: 16px;
+}
+
+.call_float {
+    position: fixed;
+    width: 65px;
+    height: 60px;
+    bottom: 85px;
+    left: 8px;
+		/*background-color: #d83135;*/
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+   /* box-shadow: 2px 2px 3px #999;*/
+    z-index: 100;
+}
+
+.call-icon {
+    margin-top: 16px;
+}
+
+/* for mobile */
+@media screen and (max-width: 767px) {
+    .whatsapp-icon {
+        margin-top: 10px;
+    }
+
+    .whatsapp_float {
+        width: 40px;
+        height: 40px;
+        bottom: 20px;
+        right: 10px;
+        font-size: 22px;
+    }
+	
+	
+	
+	 .call-icon {
+        margin-top: 10px;
+    }
+
+    .call_float {
+        width: 60px;
+        height: 60px;
+        bottom: 70px;
+        left: 4px;
+        font-size: 22px;
+    }
+}
+</style>
+
+    <!--End footer area style4-->
+
+
+</body>
+
+</html>
